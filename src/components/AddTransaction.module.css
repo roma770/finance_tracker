@@ -1,0 +1,40 @@
+.wrap { display: flex; flex-direction: column; gap: 14px; max-width: 440px; }
+
+.typeToggle { display: flex; gap: 8px; }
+.typeToggle button { flex: 1; padding: 9px; font-size: 14px; font-weight: 500; }
+.active { border-color: var(--accent); background: var(--accent-bg); color: var(--accent-text); }
+.active.danger { border-color: var(--danger); background: var(--danger-bg); color: var(--danger); }
+.active.success { border-color: var(--success); background: var(--success-bg); color: var(--success); }
+
+.field { display: flex; flex-direction: column; gap: 5px; }
+
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.submit {
+  padding: 11px;
+  font-size: 15px;
+  font-weight: 500;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  margin-top: 4px;
+}
+.submit:hover { background: #2a72c4; }
+
+.error {
+  padding: 9px 13px;
+  background: var(--danger-bg);
+  color: var(--danger);
+  border-radius: var(--radius);
+  font-size: 13px;
+}
+
+.success {
+  padding: 9px 13px;
+  background: var(--success-bg);
+  color: var(--success);
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+}

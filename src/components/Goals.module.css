@@ -1,0 +1,42 @@
+.wrap { display: flex; flex-direction: column; gap: 16px; }
+
+.header { display: flex; align-items: center; justify-content: space-between; }
+.hint { font-size: 13px; color: var(--text2); }
+.hint strong { color: var(--text); }
+.addBtn { padding: 7px 16px; font-size: 13px; background: var(--accent); color: #fff; border: none; border-radius: var(--radius); }
+.addBtn:hover { background: #2a72c4; }
+
+.formCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.emojiRow { display: flex; flex-wrap: wrap; gap: 6px; }
+.emojiBtn { padding: 6px 8px; font-size: 18px; border-radius: var(--radius); border-color: transparent; }
+.emojiActive { border-color: var(--accent); background: var(--accent-bg); }
+.formRow { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.saveBtn { padding: 9px 20px; background: var(--accent); color: #fff; border: none; border-radius: var(--radius); font-size: 14px; font-weight: 500; align-self: flex-start; }
+.saveBtn:hover { background: #2a72c4; }
+
+.list { display: flex; flex-direction: column; gap: 12px; }
+
+.goalCard { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.done { border-color: var(--success); background: var(--success-bg); }
+
+.goalHeader { display: flex; align-items: center; gap: 12px; }
+.goalEmoji { font-size: 24px; flex-shrink: 0; }
+.goalInfo { flex: 1; min-width: 0; }
+.goalName { font-size: 15px; font-weight: 500; }
+.goalSub { font-size: 12px; color: var(--text2); margin-top: 1px; }
+.goalAmounts { text-align: right; flex-shrink: 0; }
+.goalSaved { display: block; font-size: 15px; font-weight: 500; }
+.goalOf { font-size: 12px; color: var(--text2); }
+.delBtn { padding: 3px 8px; font-size: 12px; color: var(--text3); border-color: transparent; flex-shrink: 0; }
+.delBtn:hover { color: var(--danger); border-color: var(--danger); background: var(--danger-bg); }
+
+.barBg { height: 8px; background: var(--surface2); border-radius: 99px; overflow: hidden; }
+.barFill { height: 100%; background: #378ADD; border-radius: 99px; transition: width 0.4s ease; }
+.done .barFill { background: var(--success); }
+.barPct { font-size: 12px; color: var(--text2); }
+
+.depositRow { display: flex; gap: 8px; align-items: center; }
+.depositBtn { padding: 7px 14px; font-size: 13px; background: var(--success-bg); color: var(--success); border-color: var(--success); white-space: nowrap; }
+.depositBtn:hover { background: var(--success); color: #fff; }
+
+.empty { font-size: 14px; color: var(--text3); padding: 2rem 0; text-align: center; }
